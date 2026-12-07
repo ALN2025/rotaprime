@@ -5,7 +5,9 @@
   "licensed_pro_devices": {
     "6fb9f3ac015c50f7": {
       "revoked": true,
-      "revoked_at": "2026-12-07T12:31:21.913Z"
+      "revoked_at": "2026-12-07T12:31:21.913Z",
+      "source": "admin",
+      "registered_at": "2026-12-07T12:31:29.778Z"
     }
   },
   "trial_used_device_ids": [
