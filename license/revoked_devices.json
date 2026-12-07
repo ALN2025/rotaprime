@@ -1,6 +1,13 @@
 {
-  "revoked_device_ids": [],
-  "licensed_pro_devices": {},
+  "revoked_device_ids": [
+    "6fb9f3ac015c50f7"
+  ],
+  "licensed_pro_devices": {
+    "6fb9f3ac015c50f7": {
+      "revoked": true,
+      "revoked_at": "2026-12-07T12:31:21.913Z"
+    }
+  },
   "trial_used_device_ids": [
     "26e94f31d2299c143ccee569",
     "5e54dade297890a55ca1f6c6",
