@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Símbolo Sistemas A.L.N">
+  <defs>
+    <linearGradient id="aln" x1="0" y1="100" x2="100" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0753d9"/>
+      <stop offset="1" stop-color="#00d2b0"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 25 L10 50 L32 75 M55 17 L45 83 M68 25 L90 50 L68 75" fill="none" stroke="url(#aln)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
