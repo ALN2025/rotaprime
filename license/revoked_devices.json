@@ -3,12 +3,7 @@
     "6fb9f3ac015c50f7",
     "d5f62ab4c2a63341"
   ],
-  "licensed_pro_devices": {
-    "d5f62ab4c2a63341": {
-      "revoked": true,
-      "revoked_at": "2026-12-27T12:21:12.944Z"
-    }
-  },
+  "licensed_pro_devices": {},
   "trial_used_device_ids": [
     "26e94f31d2299c143ccee569",
     "5e54dade297890a55ca1f6c6",
