@@ -1,7 +1,5 @@
 {
-  "revoked_device_ids": [
-    "6fb9f3ac015c50f7"
-  ],
+  "revoked_device_ids": [],
   "licensed_pro_devices": {},
   "trial_used_device_ids": [
     "26e94f31d2299c143ccee569",
