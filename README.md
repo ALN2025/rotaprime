@@ -1,108 +1,84 @@
+<div align="center">
+
 # ROTA PRIME
 
-**Roteirizador SPX Brasil** — aplicativo Android para entregadores que trabalham com romaneio **Shopee / SPX** em todo o território nacional.
+### Mais organização para suas entregas.
 
-Desenvolvido por **[ALN System](https://github.com/ALN2025)**.
+Aplicativo Android para entregadores que precisam organizar romaneios Shopee / SPX, visualizar paradas no mapa e acompanhar suas rotas.
 
----
+**Desenvolvido por [SISTEMAS A.L.N](https://github.com/ALN2025)**
 
-## Download direto (Android)
+[![Baixar para Android](https://img.shields.io/badge/BAIXAR%20PARA%20ANDROID-ROTA%20PRIME-FF8C00?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ALN2025/rotaprime/releases/download/v2.0.0/RotaPrime.apk)
 
-| Versão | APK | Tamanho aprox. |
-|--------|-----|----------------|
-| **2.0.0** (atual) | [**Baixar RotaPrime.apk**](https://github.com/ALN2025/rotaprime/releases/download/v2.0.0/RotaPrime.apk) | ~112 MB |
+Versão disponível: **2.0.0** · Android 8.0 ou superior recomendado · Aproximadamente 112 MB
 
-> O link acima inicia o **download imediato** do instalador. Não é necessário fazer login no GitHub.
+[Ver todas as versões](https://github.com/ALN2025/rotaprime/releases) · [Suporte](#suporte)
 
-**Todas as versões:** [Releases](https://github.com/ALN2025/rotaprime/releases)
-
-### Instalação rápida
-
-1. Baixe o `.apk` pelo link acima (ou pela página de Releases).
-2. Abra o arquivo no celular e confirme a instalação.
-3. Se o Android pedir, permita **instalar apps de fonte desconhecida** apenas para o app que você usou para abrir o arquivo (Chrome, Gerenciador de arquivos, etc.).
-4. Abra o **Rota Prime**, importe sua planilha do app SPX e siga a rota no mapa.
+</div>
 
 ---
 
-## Para quem é
+## Feito para sua rotina de entregas
 
-- Entregadores **last mile** Shopee (SPX) no **Brasil inteiro** — São Paulo, Rio de Janeiro, Sul, Nordeste, Centro-Oeste e demais regiões.
-- Quem precisa **organizar paradas**, ver **pins no mapa** e acompanhar a rota com **GPS**, a partir do romaneio exportado do aplicativo SPX.
+O Rota Prime ajuda você a transformar o romaneio em uma rota organizada. Importe sua planilha, confira os endereços e acompanhe suas paradas em um só aplicativo.
 
----
+### O que você pode fazer
 
-## Principais recursos
+- **Importar o romaneio:** selecione sua planilha de entregas Shopee / SPX em formato XLSX ou CSV.
+- **Conferir as entregas:** visualize os dados identificados antes de iniciar a rota.
+- **Acompanhar no mapa:** veja as paradas e sua posição atual durante o trabalho.
+- **Consultar a lista:** acompanhe a sequência e os detalhes das entregas.
+- **Organizar seu percurso:** utilize os recursos disponíveis no seu plano para facilitar a rotina.
+- **Falar com o suporte:** acesse o atendimento pelo WhatsApp nas configurações do aplicativo.
 
-- **Importação de romaneio** — planilha `.xlsx` ou `.csv` exportada do app SPX Shopee Brasil.
-- **Prévia inteligente** — quantidade de entregas e **cidade · UF** detectadas na planilha.
-- **Mapa com pins** — endereços geolocalizados (CEP e endereço em nível nacional).
-- **Lista e ordem do romaneio** — sequência / sacola alinhada à operação.
-- **GPS ao vivo** — posição do entregador no mapa durante a rota.
-- **Multitarefa** — minimizar o app e voltar sem perder o mapa e os pins (quando o aparelho permite).
-- **Suporte** — feedback e ajuda via WhatsApp em **Configurações** (dentro do app).
+## Baixar e instalar
 
----
+1. No celular Android, toque em **[Baixar Rota Prime](https://github.com/ALN2025/rotaprime/releases/download/v2.0.0/RotaPrime.apk)**.
+2. Quando o download terminar, abra o arquivo baixado.
+3. Se solicitado, permita que o navegador ou gerenciador de arquivos instale aplicativos dessa fonte.
+4. Confirme a instalação e abra o **Rota Prime**.
+5. Importe seu romaneio e permita o acesso à localização para usar o mapa.
 
-## Requisitos
+> O download é gratuito e não exige conta no GitHub. A disponibilidade de recursos pode variar conforme o plano.
 
-| Item | Detalhe |
-|------|---------|
-| Sistema | Android 8.0 ou superior (recomendado) |
-| Hardware | GPS; espaço livre para instalação (~120 MB) |
-| Rede | Internet na importação para posicionar endereços no mapa |
-| Romaneio | Export SPX em `.xlsx` ou `.csv` |
+### Antes de começar
 
----
+Você precisará de um celular Android com GPS, espaço livre para instalar o aplicativo e conexão com a internet para localizar endereços no mapa. Tenha em mãos o romaneio exportado do aplicativo SPX.
 
-## Como usar (fluxo resumido)
+## Como usar
 
-1. **Importar** — escolha a planilha do dia no app SPX.
-2. **Conferir** — veja cidade, colunas e amostra de endereços na prévia.
-3. **Personalizar** — marque o que deseja ver ao chegar na entrega (telefone, AWB, etc.).
-4. **Iniciar rota** — mapa, lista e navegação conforme seu plano (Free / Pro).
-
----
+1. **Importe** a planilha do dia.
+2. **Confira** os dados e endereços identificados.
+3. **Inicie a rota** e acompanhe suas paradas pelo mapa ou pela lista.
+4. **Consulte as entregas** durante o percurso.
 
 ## Planos
 
-O app oferece uso **gratuito** com limites de pacotes e recursos avançados no **Plano Pro** (otimização de rota, mapa Google, etc.). Detalhes dentro do aplicativo em **Configurações → Planos**.
+O Rota Prime oferece um plano gratuito e recursos adicionais no **Plano Pro**. Consulte os limites, valores e benefícios atualizados em **Configurações → Planos**, dentro do aplicativo.
+
+## Privacidade
+
+Os romaneios podem conter informações pessoais dos destinatários. Evite compartilhá-los em grupos ou canais públicos e consulte a política de privacidade disponível no aplicativo.
+
+## Suporte
+
+Precisa de ajuda com a instalação ou com o aplicativo? Acesse **Configurações → Enviar feedback no WhatsApp** no Rota Prime.
+
+Para consultar atualizações, acesse a página de [versões disponíveis](https://github.com/ALN2025/rotaprime/releases).
+
+## Tecnologias
+
+Flutter · Dart · Riverpod · Isar · Flutter Map · Google Maps · Geolocalização
 
 ---
 
-## Privacidade e dados
+<div align="center">
 
-O romaneio é processado no dispositivo para montar a rota. Consulte a **Política de privacidade** no menu do app. Não compartilhe planilhas com dados de clientes em canais públicos.
+**ROTA PRIME**  
+Organização para quem está sempre em movimento.
 
----
+<a href="https://github.com/ALN2025"><img src="assets/sistemas-aln.svg" alt="Símbolo SISTEMAS A.L.N" width="36"></a>
 
-## Suporte e contato
+**[SISTEMAS A.L.N](https://github.com/ALN2025)**
 
-- **No app:** Configurações → **Enviar feedback no WhatsApp** (ALN System).
-- **Repositório:** [github.com/ALN2025/rotaprime](https://github.com/ALN2025/rotaprime)
-- **Problemas conhecidos / novidades:** aba [Releases](https://github.com/ALN2025/rotaprime/releases)
-
----
-
-## Changelog (2.0.0)
-
-- Foco em **romaneio Shopee Brasil** (planilha SPX).
-- Nova identidade visual: **Roteirizador SPX Brasil**.
-- Geocodificação e prévia por **cidade/UF** em qualquer estado.
-- Estabilidade do **mapa ao retornar** de outros aplicativos.
-- Melhorias no canal de **suporte WhatsApp**.
-
-Versões anteriores: [Releases](https://github.com/ALN2025/rotaprime/releases).
-
----
-
-## Desenvolvimento
-
-O código-fonte do produto pode ser mantido em repositório separado ou atualizado conforme a política ALN System. Este repositório público concentra **distribuição do APK** e documentação para entregadores.
-
----
-
-<p align="center">
-  <strong>ROTA PRIME</strong> · Roteirizador SPX Brasil<br>
-  <sub>ALN System © 2025–2026</sub>
-</p>
+</div>
